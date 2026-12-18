@@ -1,0 +1,131 @@
+{
+  "jaipur": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hawa_Mahal_2011.jpg/1280px-Hawa_Mahal_2011.jpg",
+    "title": "Hawa Mahal 2011.jpg",
+    "artist": "Marcin Białek",
+    "license": "CC BY-SA 4.0"
+  },
+  "udaipur": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1280px-Pichola_lake_sunset.JPG",
+    "title": "Pichola lake sunset.JPG",
+    "artist": "Arjuncm3",
+    "license": "CC BY-SA 3.0"
+  },
+  "jaisalmer": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/1280px-Jaisalmer_forteresse.jpg",
+    "title": "Jaisalmer forteresse.jpg",
+    "artist": "Gérard Janot",
+    "license": "CC BY-SA 3.0"
+  },
+  "manali": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bouldering_in_Solang_Valley_-_Manali%2C_India.jpg/1280px-Bouldering_in_Solang_Valley_-_Manali%2C_India.jpg",
+    "title": "Bouldering in Solang Valley - Manali, India.jpg",
+    "artist": "Ryan Weller",
+    "license": "CC BY 2.0"
+  },
+  "shimla": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Shimla_night.jpg/1280px-Shimla_night.jpg",
+    "title": "Shimla night.jpg",
+    "artist": "KennyOMG",
+    "license": "CC BY-SA 4.0"
+  },
+  "kashmir": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dal_Lake%2C_Srinagar%2C_July_2012.jpg/1280px-Dal_Lake%2C_Srinagar%2C_July_2012.jpg",
+    "title": "Dal Lake, Srinagar, July 2012.jpg",
+    "artist": "Vineetmbbs",
+    "license": "CC BY-SA 3.0"
+  },
+  "rishikesh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Laxman_Jhula%2C_Rishikesh%2C_Uttarkhand%2C_India.jpg/1280px-Laxman_Jhula%2C_Rishikesh%2C_Uttarkhand%2C_India.jpg",
+    "title": "Laxman Jhula, Rishikesh, Uttarkhand, India.jpg",
+    "artist": "Deepanshu Mittall",
+    "license": "CC BY-SA 4.0"
+  },
+  "varanasi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Dashashwamedh_Ghat%2C_Varanasi_%288717529602%29.jpg",
+    "title": "Dashashwamedh Ghat, Varanasi (8717529602).jpg",
+    "artist": "Matt Stabile",
+    "license": "CC BY 2.0"
+  },
+  "goa": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Palolem_beach.jpg",
+    "title": "Palolem beach.jpg",
+    "artist": "Satyajit Nayak",
+    "license": "CC BY-SA 4.0"
+  },
+  "kerala": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kerala_backwater_scene.jpg/1280px-Kerala_backwater_scene.jpg",
+    "title": "Kerala backwater scene.jpg",
+    "artist": "https://www.flickr.com/photos/thursdaynext/",
+    "license": "CC BY 2.0"
+  },
+  "munnar": {
+    "error": "HTTP 429"
+  },
+  "ooty": {
+    "error": "HTTP 429"
+  },
+  "coorg": {
+    "error": "HTTP 429"
+  },
+  "darjeeling": {
+    "error": "HTTP 429"
+  },
+  "meghalaya": {
+    "error": "HTTP 429"
+  },
+  "sikkim": {
+    "error": "HTTP 429"
+  },
+  "andaman": {
+    "error": "HTTP 429"
+  },
+  "hampi": {
+    "error": "HTTP 429"
+  },
+  "agra": {
+    "error": "HTTP 429"
+  },
+  "rann-of-kutch": {
+    "error": "HTTP 429"
+  },
+  "hotel-heritage": {
+    "error": "HTTP 429"
+  },
+  "hotel-beach": {
+    "error": "HTTP 429"
+  },
+  "hotel-luxury": {
+    "error": "HTTP 429"
+  },
+  "hotel-houseboat": {
+    "error": "HTTP 429"
+  },
+  "hotel-mountain": {
+    "error": "HTTP 429"
+  },
+  "hotel-city": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Taj_Mahal_Palace_Hotel.jpg/1280px-Taj_Mahal_Palace_Hotel.jpg",
+    "title": "Taj Mahal Palace Hotel.jpg",
+    "artist": "Joe Ravi",
+    "license": "CC BY-SA 3.0"
+  },
+  "hotel-room": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Bed_Making_Ergonomics.jpg/1280px-Bed_Making_Ergonomics.jpg",
+    "title": "Bed Making Ergonomics.jpg",
+    "artist": "HarvardOcDoc",
+    "license": "CC BY-SA 4.0"
+  },
+  "package-honeymoon": {
+    "error": "HTTP 429"
+  },
+  "package-wildlife": {
+    "error": "HTTP 429"
+  },
+  "package-adventure": {
+    "error": "HTTP 429"
+  },
+  "package-spiritual": {
+    "error": "HTTP 429"
+  }
+}

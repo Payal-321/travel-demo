@@ -1,0 +1,212 @@
+{
+  "jaipur": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hawa_Mahal_2011.jpg/1280px-Hawa_Mahal_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Hawa Mahal 2011.jpg",
+    "artist": "Marcin Bia┼éek",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_2011.jpg"
+  },
+  "udaipur": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1280px-Pichola_lake_sunset.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Pichola lake sunset.JPG",
+    "artist": "Arjuncm3",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pichola_lake_sunset.JPG"
+  },
+  "jaisalmer": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/1280px-Jaisalmer_forteresse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Jaisalmer forteresse.jpg",
+    "artist": "G├⌐rard Janot",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg"
+  },
+  "manali": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bouldering_in_Solang_Valley_-_Manali%2C_India.jpg/1280px-Bouldering_in_Solang_Valley_-_Manali%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Bouldering in Solang Valley - Manali, India.jpg",
+    "artist": "Ryan Weller",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouldering_in_Solang_Valley_-_Manali,_India.jpg"
+  },
+  "shimla": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Shimla_night.jpg/1280px-Shimla_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Shimla night.jpg",
+    "artist": "KennyOMG",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shimla_night.jpg"
+  },
+  "kashmir": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dal_Lake%2C_Srinagar%2C_July_2012.jpg/1280px-Dal_Lake%2C_Srinagar%2C_July_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Dal Lake, Srinagar, July 2012.jpg",
+    "artist": "Vineetmbbs",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dal_Lake,_Srinagar,_July_2012.jpg"
+  },
+  "rishikesh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Laxman_Jhula%2C_Rishikesh%2C_Uttarkhand%2C_India.jpg/1280px-Laxman_Jhula%2C_Rishikesh%2C_Uttarkhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Laxman Jhula, Rishikesh, Uttarkhand, India.jpg",
+    "artist": "Deepanshu Mittall",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laxman_Jhula,_Rishikesh,_Uttarkhand,_India.jpg"
+  },
+  "varanasi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Dashashwamedh_Ghat%2C_Varanasi_%288717529602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Dashashwamedh Ghat, Varanasi (8717529602).jpg",
+    "artist": "Matt Stabile",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat,_Varanasi_(8717529602).jpg"
+  },
+  "goa": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Palolem_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Palolem beach.jpg",
+    "artist": "Satyajit Nayak",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palolem_beach.jpg"
+  },
+  "kerala": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kerala_backwater_scene.jpg/1280px-Kerala_backwater_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Kerala backwater scene.jpg",
+    "artist": "https://www.flickr.com/photos/thursdaynext/",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kerala_backwater_scene.jpg"
+  },
+  "munnar": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Munnar_tea_gardens.jpg/1280px-Munnar_tea_gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Munnar tea gardens.jpg",
+    "artist": "",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Munnar_tea_gardens.jpg"
+  },
+  "ooty": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Nilgiri_Mountain_Train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Nilgiri Mountain Train.jpg",
+    "artist": "Enchant_me",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Train.jpg"
+  },
+  "coorg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Coffee_Coconuts_Pepper_Estate_Coorg_Feb24_A7C_09365.jpg/1280px-Coffee_Coconuts_Pepper_Estate_Coorg_Feb24_A7C_09365.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Coffee Coconuts Pepper Estate Coorg Feb24 A7C 09365.jpg",
+    "artist": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but p",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffee_Coconuts_Pepper_Estate_Coorg_Feb24_A7C_09365.jpg"
+  },
+  "darjeeling": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Darjeeling_Himalayan_Railway%2Ctoy_train_%281%29.jpg/1280px-Darjeeling_Himalayan_Railway%2Ctoy_train_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Darjeeling Himalayan Railway,toy train (1).jpg",
+    "artist": "Syed Sajidul Islam",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway,toy_train_(1).jpg"
+  },
+  "meghalaya": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/A_double_decker_living_bridge_in_Meghalaya%2C_December_2011.jpg/1280px-A_double_decker_living_bridge_in_Meghalaya%2C_December_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:A double decker living bridge in Meghalaya, December 2011.jpg",
+    "artist": "Vinayak Hegde",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_double_decker_living_bridge_in_Meghalaya,_December_2011.jpg"
+  },
+  "sikkim": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gurudongmar_Lake%2CNorth_Sikkim%2CIndia_2010-05-08.jpg/1280px-Gurudongmar_Lake%2CNorth_Sikkim%2CIndia_2010-05-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Gurudongmar Lake,North Sikkim,India 2010-05-08.jpg",
+    "artist": "Schwiki",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake,North_Sikkim,India_2010-05-08.jpg"
+  },
+  "andaman": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Havelock_Island%2C_Radhanagar_Beach%2C_tropical_bliss%2C_Andaman_Islands.jpg/1280px-Havelock_Island%2C_Radhanagar_Beach%2C_tropical_bliss%2C_Andaman_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Havelock Island, Radhanagar Beach, tropical bliss, Andaman Islands.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Havelock_Island,_Radhanagar_Beach,_tropical_bliss,_Andaman_Islands.jpg"
+  },
+  "hampi": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Virupaksha_Temple_-_Gopuram_-_Detail_-_1.jpg/1280px-Virupaksha_Temple_-_Gopuram_-_Detail_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Virupaksha Temple - Gopuram - Detail - 1.jpg",
+    "artist": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_-_Gopuram_-_Detail_-_1.jpg"
+  },
+  "agra": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Taj_Mahal_in_March_2004.jpg/1280px-Taj_Mahal_in_March_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Taj Mahal in March 2004.jpg",
+    "artist": "Dhirad, picture edited by J. A. Knudsen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_in_March_2004.jpg"
+  },
+  "rann-of-kutch": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Rann_of_Kutch_-_White_Desert_2.jpg/1280px-Rann_of_Kutch_-_White_Desert_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Rann of Kutch - White Desert 2.jpg",
+    "artist": "Superfast1111",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rann_of_Kutch_-_White_Desert_2.jpg"
+  },
+  "hotel-heritage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Behar_Herald_31-12-2016.pdf/page1-1280px-Behar_Herald_31-12-2016.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Behar Herald 31-12-2016.pdf",
+    "artist": "",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Behar_Herald_31-12-2016.pdf"
+  },
+  "hotel-beach": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Fort_Aguada_Beach_Resort_Hotel_Goa_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Taj Fort Aguada Beach Resort Hotel Goa 1.JPG",
+    "artist": "Drmarathe",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Fort_Aguada_Beach_Resort_Hotel_Goa_1.JPG"
+  },
+  "hotel-luxury": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/India_-_Udaipur_-_045_-_The_central_courtyear_of_the_Udaivilas_Oberoi_Resort_%281060223032%29.jpg/1280px-India_-_Udaipur_-_045_-_The_central_courtyear_of_the_Udaivilas_Oberoi_Resort_%281060223032%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:India - Udaipur - 045 - The central courtyear of the Udaivilas Oberoi Resort (1060223032).jpg",
+    "artist": "McKay Savage from London, UK",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:India_-_Udaipur_-_045_-_The_central_courtyear_of_the_Udaivilas_Oberoi_Resort_(1060223032).jpg"
+  },
+  "hotel-houseboat": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kerala_Houseboat_Breakfast.JPG/1280px-Kerala_Houseboat_Breakfast.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Kerala Houseboat Breakfast.JPG",
+    "artist": "P.K.Niyogi",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kerala_Houseboat_Breakfast.JPG"
+  },
+  "hotel-mountain": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Shimla%2C_1850s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Shimla, 1850s.jpg",
+    "artist": "Artist: D. Roberts; Engraver: J. B. Allen",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Shimla,_1850s.jpg"
+  },
+  "hotel-city": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Recepcion_del_hotel_d%27angelis_1913_ok..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Recepcion del hotel d'angelis 1913 ok..jpg",
+    "artist": "Giacomo D'Angelis",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Recepcion_del_hotel_d%27angelis_1913_ok..jpg"
+  },
+  "package-honeymoon": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kumarakom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Kumarakom.JPG",
+    "artist": "Sulfis",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kumarakom.JPG"
+  },
+  "package-wildlife": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Reclining_Tiger%2C_Ranthambore_National_Park.JPG/1280px-Reclining_Tiger%2C_Ranthambore_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Reclining Tiger, Ranthambore National Park.JPG",
+    "artist": "LuisVilla",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reclining_Tiger,_Ranthambore_National_Park.JPG"
+  },
+  "package-adventure": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Rafting_in_the_Ganga%2C_Rishikesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Rafting in the Ganga, Rishikesh.jpg",
+    "artist": "Daniel Echeverri",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rafting_in_the_Ganga,_Rishikesh.jpg"
+  },
+  "package-spiritual": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sikh_pilgrim_at_the_Golden_Temple_%28Harmandir_Sahib%29_in_Amritsar%2C_India.jpg/1280px-Sikh_pilgrim_at_the_Golden_Temple_%28Harmandir_Sahib%29_in_Amritsar%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Sikh pilgrim at the Golden Temple (Harmandir Sahib) in Amritsar, India.jpg",
+    "artist": "Paulrudd",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sikh_pilgrim_at_the_Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg"
+  }
+}
